@@ -38,6 +38,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0229-majority-element-ii) |
@@ -229,6 +230,7 @@
 | [0050-powx-n](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -534,6 +536,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0204-count-primes) |
 | [2753-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/2753-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Recursion
@@ -577,6 +580,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/3483-unique-3-digit-even-numbers) |
@@ -658,4 +662,16 @@
 | [1148-article-views-i](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/1757-recyclable-and-low-fat-products) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
