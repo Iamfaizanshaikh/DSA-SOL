@@ -233,6 +233,7 @@
 | [0268-missing-number](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0507-perfect-number](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0836-rectangle-overlap) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/1248-count-number-of-nice-subarrays) |
