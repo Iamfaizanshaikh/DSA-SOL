@@ -53,6 +53,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0410-split-array-largest-sum) |
+| [0414-third-maximum-number](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -345,6 +346,7 @@
 | [0268-missing-number](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Iamfaizanshaikh/DSA-SOL/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
